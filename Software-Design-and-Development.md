@@ -1,17 +1,27 @@
-# Development methodologies 
-- Describe and compare the development methodologies:
-  - Iterative development process
-  - agile methodologies
-# Analysis 
+## Development methodologies 
+Describe and compare the development methodologies:
+- Iterative development process
+- agile methodologies
 
-# Design 
+## Analysis 
+Identify the:
+- purpose
+- scope
+- boundaries
+- functional requirements 
+of a problem that relates to the design and implementation at this level, in terms of:
+- inputs
+- processes
+- outputs
 
-# Implementation (data types and structures) 
+## Design 
 
-# Implementation (computational constructs) 
+## Implementation (data types and structures) 
 
-# Implementation (algorithm specification) 
+## Implementation (computational constructs) 
 
-# Testing 
+## Implementation (algorithm specification) 
 
-# Evaluation 
+## Testing 
+
+## Evaluation 
